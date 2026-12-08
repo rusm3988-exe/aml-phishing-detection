@@ -1,0 +1,3 @@
+Model,Evaluation,Accuracy,Balanced Accuracy,Precision (phishing),Recall (phishing),F1 (phishing),ROC-AUC,Average Precision,MCC,FPR,FNR,Threshold,TN,FP,FN,TP
+Majority-class baseline,Internal test,0.4811374952125622,0.5,0.4811374952125622,1.0,0.6496864697136208,0.5,0.4811374952125622,0.0,1.0,0.0,0.5,0,10838,0,10050
+Majority-class baseline,External PhishTank,0.5534123222748815,0.5,0.5534123222748815,1.0,0.7125118223144278,0.5,0.5534123222748815,0.0,1.0,0.0,0.5,0,18846,0,23354
